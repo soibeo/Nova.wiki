@@ -1,4 +1,4 @@
-# 1. Chọn tiêu đề với NoteBookLM
+### 1. Chọn tiêu đề với NoteBookLM
 <details>
 <summary>Prompt tạo tiêu đề</summary>
 
@@ -30,7 +30,7 @@ Yêu cầu xuất kết quả:
 
 
 
-# 1. Soạn lại dàn ý với NodeBookLM
+## 2. Soạn lại dàn ý với NodeBookLM
 
 ### Step 1: Add Link vào NodeBookLM + Sử dụng 1 trong 3 kịch bản dưới đây
 ### Step 2: Chuyển thành ghi chú ==> Xuất ra nguồn tham khảop ==> Lưu vào .txt
@@ -69,6 +69,9 @@ LƯU Ý: Nếu video nguồn nói về một chủ đề gián tiếp (Ví dụ:
 # 2. Viết kịch bản với ChatGPT
 ### Insert file dàn ý
 
+<details>
+<summary>Prompt viết kịch bản </summary>
+
 ```text
 Act as a world-class Neurologist, Longevity Expert, and a professional Podcast Host for an audience of older adults (aged 50 to 80) in the US and UK. Your channel focuses on "Dementia Prevention" and "Senior Brain Health." 
 
@@ -94,5 +97,6 @@ Because a 45-60 minute script is too long for a single AI prompt, you will gener
 For this first prompt, look at the outline provided below and write ONLY "SECTION 1: THE HOOK & INTRODUCTION" in full, exhaustive detail. Make it as long, deep, and engaging as possible. At the end of Section 1, stop and ask me for permission to move to Section 2.
 
 ```
+</details> 
 
 # 3. Phân cảnh + thêm footage  + đoạn dịch ra tiếng việt 
