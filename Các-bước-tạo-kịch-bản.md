@@ -62,9 +62,6 @@ Hãy lập một bảng so sánh các chỉ số (nếu vidIQ trả về số li
 
 ## 2. Soạn lại dàn ý với NodeBookLM
 
-### Step 1: Add Link vào NodeBookLM + Sử dụng 1 trong 3 kịch bản dưới đây
-### Step 2: Chuyển thành ghi chú ==> Xuất ra nguồn tham khảop ==> Lưu vào .txt
-
 <details>
 <summary>Prompt viết dàn ý - 4 phần</summary>
 
@@ -76,6 +73,7 @@ Tôi sẽ cung cấp cho bạn một tài liệu nguồn (Video YouTube). Nhiệ
 Khung ý chính này phải được định hình lại hoàn toàn để phục vụ duy nhất cho:
 - CHỦ ĐỀ: Phòng ngừa suy giảm trí nhớ, sa sút trí tuệ (Dementia Prevention) và bảo vệ sức khỏe não bộ chuyên sâu (Senior Brain Health).
 - ĐỐI TƯỢNG KHÁN GIẢ: Nam và nữ từ 50 - 80 tuổi tại các nước nói tiếng Anh (Mỹ, Anh, Úc, Canada).
+- TIÊU ĐỀ: =======Tiêu đề here===========
 
 HÃY TUÂN THỦ NGHIÊM NGẶT CÁC NGUYÊN TẮC SAU ĐỂ TẠO KHUNG Ý CHÍNH:
 
