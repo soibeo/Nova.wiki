@@ -1,13 +1,6 @@
 # 1. Chọn tiêu đề với NoteBookLM
 <details>
-<summary>Click để xem command</summary>
-```
-
-123123
-```
-</details>
-
-
+<summary>Prom tạo tiêu đề</summary>
 
 ```text
 Bạn là một Chuyên gia Thần kinh học kiêm Chuyên gia Tối ưu hóa Tiêu đề YouTube (YouTube Title Strategist). 
@@ -32,6 +25,7 @@ Yêu cầu xuất kết quả:
 1. Ghi rõ chủ đề cốt lõi mà bạn đã chọn từ video nguồn là gì ở dòng đầu tiên.
 2. Trình bày danh sách các tiêu đề rõ ràng theo từng công thức. Mỗi tiêu đề tiếng Anh phải đi kèm bản dịch nghĩa tiếng Việt ngay bên dưới.
 ```
+</details> 
 
 
 
@@ -71,7 +65,6 @@ LƯU Ý: Nếu video nguồn nói về một chủ đề gián tiếp (Ví dụ:
 
 # 2. Viết kịch bản với ChatGPT
 ### Insert file dàn ý
-
 
 ```text
 Act as a world-class Neurologist, Longevity Expert, and a professional Podcast Host for an audience of older adults (aged 50 to 80) in the US and UK. Your channel focuses on "Dementia Prevention" and "Senior Brain Health." 
