@@ -31,7 +31,7 @@ LƯU Ý: Nếu video nguồn nói về một chủ đề gián tiếp (Ví dụ:
 ```
 
 
-# Viết kịch bản với ChatGPT
+# 2. Viết kịch bản với ChatGPT
 ### Insert file dàn ý
 
 
@@ -60,3 +60,5 @@ Because a 45-60 minute script is too long for a single AI prompt, you will gener
 For this first prompt, look at the outline provided below and write ONLY "SECTION 1: THE HOOK & INTRODUCTION" in full, exhaustive detail. Make it as long, deep, and engaging as possible. At the end of Section 1, stop and ask me for permission to move to Section 2.
 
 ```
+
+# 3. Phân cảnh + thêm footage  + đoạn dịch ra tiếng việt 
