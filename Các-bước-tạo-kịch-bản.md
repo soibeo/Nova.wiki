@@ -95,7 +95,6 @@ LƯU Ý: Nếu video nguồn nói về một chủ đề gián tiếp (Ví dụ:
 </details> 
 
 ## 3. Viết kịch bản với ChatGPT
-### Insert file dàn ý
 
 <details>
 <summary>Prompt viết kịch bản </summary>
