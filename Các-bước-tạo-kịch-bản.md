@@ -37,7 +37,26 @@ YÊU CẦU XUẤT KẾ QUẢ:
 </details> 
 
 
+<details>
+<summary>Prompt chọn tiêu đề/summary>
 
+```text
+Bạn là một Chuyên gia YouTube SEO kiêm Chuyên gia Phân tích Dữ liệu thị trường (Data Analyst). Hãy kích hoạt công cụ dữ liệu vidIQ để phân tích danh sách các tiêu đề video tiềm năng dưới đây.
+
+Mục tiêu: Tìm ra TIÊU ĐỀ/CHỦ ĐỀ TỐT NHẤT cho một video/podcast dài 45-60 phút dành cho khán giả Âu-Mỹ từ 50-80 tuổi về chủ đề "Phòng ngừa sa sút trí tuệ (Dementia Prevention)".
+
+[DANH SÁCH TIÊU ĐỀ TỪ NOTEBOOKLM]:
+- [Dán 9 tiêu đề tiếng Anh từ NotebookLM vào đây]
+
+HÃY THỰC HIỆN CÁC BƯỚC PHÂN TÍCH SAU:
+1. Sử dụng vidIQ để kiểm tra các chỉ số SEO của các từ khóa chính nằm trong 9 tiêu đề trên tại thị trường US/UK bao gồm: Search Volume (Khối lượng tìm kiếm hàng tháng) và Competition Score (Mức độ cạnh tranh).
+2. Lọc ra Top 3 tiêu đề có điểm "Overall Score" cao nhất (Ưu tiên các tiêu đề có lượng tìm kiếm cao nhưng mức độ cạnh tranh từ các kênh lớn thấp hoặc trung bình).
+3. Đánh giá dựa trên tâm lý khán giả 50-80 tuổi (mức độ thu hút, tính tò mò, đánh trúng nỗi sợ mất sự tự chủ).
+
+KẾT QUẢ XUẤT RA:
+Hãy lập một bảng so sánh các chỉ số (nếu vidIQ trả về số liệu cụ thể) và đưa ra kết luận: "Tiêu đề chiến thắng (Winner Title) tốt nhất là gì và tại sao?" bằng tiếng Việt.
+```
+</details> 
 
 ## 2. Soạn lại dàn ý với NodeBookLM
 
