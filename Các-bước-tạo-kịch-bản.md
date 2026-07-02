@@ -60,15 +60,6 @@ Hãy lập một bảng so sánh các chỉ số (nếu vidIQ trả về số li
 </details> 
 
 
-<details>
-<summary>Prompt viết dàn ý - 4 phần</summary>
-
-```text
-Nội dung1
-```
-
-</details> 
-
 ## 2. Soạn lại dàn ý với NodeBookLM
 
 ### Step 1: Add Link vào NodeBookLM + Sử dụng 1 trong 3 kịch bản dưới đây
@@ -139,3 +130,12 @@ For this first prompt, look at the outline provided below and write ONLY "SECTIO
 </details> 
 
 ## 4. Phân cảnh + thêm footage  + đoạn dịch ra tiếng việt 
+
+<details>
+<summary>Prompt viết dàn ý - 4 phần</summary>
+
+```text
+Nội dung1
+```
+
+</details> 
