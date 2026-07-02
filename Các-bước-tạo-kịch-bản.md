@@ -5,27 +5,39 @@
 ```text
 Bạn là một Chuyên gia Thần kinh học kiêm Chuyên gia Tối ưu hóa Tiêu đề YouTube (YouTube Title Strategist). 
 
-Tôi sẽ cung cấp cho bạn một danh sách các [TỪ KHÓA MỤC TIÊU] có lượt tìm kiếm cao. Nhiệm vụ của bạn là phân tích tài liệu nguồn (Video YouTube) tôi cung cấp, tự động chọn ra 1 CHỦ ĐỀ cốt lõi phù hợp nhất cho khán giả từ 50-80 tuổi tại Âu-Mỹ, và bắt buộc phải LỒNG GHÉP các từ khóa này vào quá trình sáng tạo tiêu đề và định hướng nội dung.
+Nhiệm vụ của bạn là phân tích TOÀN BỘ CÁC TÀI LIỆU NGUỒN (bao gồm video gốc và các tài liệu bổ sung tôi đã nạp vào hệ thống). Hãy chọn ra 1 CHỦ ĐỀ cốt lõi để đặt tiêu đề và định hướng nội dung cho video dài 45-60 phút dành cho khán giả từ 50-80 tuổi tại Âu-Mỹ, tập trung vào "Phòng ngừa sa sút trí tuệ (Dementia Prevention) và bảo vệ sức khỏe não bộ (Senior Brain Health)".
 
 [TỪ KHÓA MỤC TIÊU BẮT BUỘC]:
-- [Dán các từ khóa bạn tìm được từ VidIQ/YouTube vào đây, ví dụ: "how to prevent dementia naturally", "brain fog recovery", "best foods for senior brain"]
+dementia prevention
+senior brain health
+dementia awareness
+brain healthy foods
+how to prevent dementia
+best foods for brain health
 
-Hãy tạo cho tôi các TIÊU ĐỀ VIDEO TIẾNG ANH (Kèm bản dịch tiếng Việt) dựa trên đúng 3 công thức bắt buộc sau đây. Tiêu đề phải chứa từ khóa mục tiêu và đánh trúng tâm lý muốn giữ gìn sự tự chủ (Independence) của người già phương Tây:
+HÃY TUÂN THỦ NGHIÊM NGẶT 3 NGUYÊN TẮC KIỂM SOÁT DỮ LIỆU SAU ĐỂ TRÁNH FAKE DATA:
 
-CÔNG THỨC 1: [Số] + [Từ khóa mục tiêu] + [Lợi ích / Nỗi sợ hãi]
-- Hãy tạo ra 3 phương án tiêu đề.
+1. TUÂN THỦ TÀI LIỆU GỐC (Strictly Evidence-Based): 
+Không được tự ý bịa ra các thông tin, hoạt động, hay hành vi không có trong tài liệu nguồn. Bạn phải XÀO NẤU LẠI (Rewrite & Mix) các dữ liệu khoa học thực tế từ nguồn nhưng thay đổi cách diễn đạt, đảo cấu trúc logic để tạo ra góc nhìn mới và né thuật toán quét trùng lặp của YouTube.
+
+2. MỞ RỘNG SỐ LƯỢNG (Expand Content): 
+Tài liệu video gốc chỉ nói về 4 loại cá tốt và 4 loại cá xấu. Bạn hãy quét qua toàn bộ các TÀI LIỆU NGUỒN BỔ SUNG mà tôi đã nạp vào để tìm thêm các loại thực phẩm/yếu tố khác, nhằm MỞ RỘNG nội dung lên thành 6 hoặc 8 loại (Ví dụ: 6-8 loại cá hoặc tác nhân tốt/xấu cho não bộ). Nếu tài liệu bổ sung không có đủ, hãy chỉ tập trung khai thác sâu và xào nấu lại đúng số lượng có trong nguồn một cách chi tiết nhất, TUYỆT ĐỐI KHÔNG TỰ BỊA RA LOẠI MỚI ngoài nguồn.
+
+3. TẠO TIÊU ĐỀ THEO 3 CÔNG THỨC (Chứa từ khóa mục tiêu và bám sát nội dung xào nấu):
+
+CÔNG THỨC 1: [Số] + [Từ khóa mục tiêu] + [Lợi ích / Nỗi sợ hãi liên quan đến Dementia]
+- Tạo 3 phương án tiêu đề (Tiếng Anh + Dịch nghĩa tiếng Việt).
 
 CÔNG THỨC 2: [Câu hỏi chứa từ khóa mục tiêu] + [Con số]
-- Hãy tạo ra 3 phương án tiêu đề.
+- Tạo 3 phương án tiêu đề (Tiếng Anh + Dịch nghĩa tiếng Việt).
 
-CÔNG THỨC 3: [Mở đầu thu hút] + [Từ khóa mục tiêu] + [Lời hứa giá trị]
-- Hãy tạo ra 3 phương án tiêu đề.
+CÔNG THỨC 3: [Mở đầu thu hút] + [Từ khóa mục tiêu] + [Lời hứa giá trị về bảo vệ não bộ]
+- Tạo 3 phương án tiêu đề (Tiếng Anh + Dịch nghĩa tiếng Việt).
 
 YÊU CẦU XUẤT KẾ QUẢ:
-1. Ghi rõ chủ đề cốt lõi mà bạn đã chọn từ video nguồn.
-2. Trình bày danh sách 9 tiêu đề theo 3 công thức (Tiếng Anh + Dịch nghĩa tiếng Việt).
-3. Định hướng nội dung (Content Direction): Gợi ý ngắn gọn cách lồng ghép các [TỪ KHÓA MỤC TIÊU] trên vào Khung ý chính (Outline) 45-60 phút sau này sao cho logic và tự nhiên nhất, liên quan trực tiếp đến bệnh Sa sút trí tuệ (Dementia).
-
+1. Ghi rõ chủ đề cốt lõi được trích xuất (Không bịa đặt).
+2. Trình bày danh sách 9 tiêu đề.
+3. Định hướng nội dung (Content Direction): Liệt kê danh sách 6-8 loại (hoặc số lượng tối đa tìm được trong nguồn) sẽ được đưa vào video, đi kèm luận điểm khoa học ngắn gọn của từng loại dựa trên tài liệu.
 ```
 </details> 
 
