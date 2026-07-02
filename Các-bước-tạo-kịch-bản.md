@@ -68,7 +68,7 @@ LƯU Ý: Nếu video nguồn nói về một chủ đề gián tiếp (Ví dụ:
 ```
 </details> 
 
-# 2. Viết kịch bản với ChatGPT
+## 3. Viết kịch bản với ChatGPT
 ### Insert file dàn ý
 
 <details>
@@ -101,4 +101,4 @@ For this first prompt, look at the outline provided below and write ONLY "SECTIO
 ```
 </details> 
 
-# 3. Phân cảnh + thêm footage  + đoạn dịch ra tiếng việt 
+## 4. Phân cảnh + thêm footage  + đoạn dịch ra tiếng việt 
