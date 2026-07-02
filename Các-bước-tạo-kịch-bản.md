@@ -1,7 +1,7 @@
 # 1. Soạn lại dàn ý với NodeBookLM
 
-### Add Link vào NodeBookLM
-### Chuyển thành ghi chú ==> Xuất ra nguồn tham khảop ==> Lưu vào .txt
+### Step 1: Add Link vào NodeBookLM + Sử dụng 1 trong 3 kịch bản dưới đây
+### Step 2: Chuyển thành ghi chú ==> Xuất ra nguồn tham khảop ==> Lưu vào .txt
 
 ```text
 Bạn là một Chuyên gia Thần kinh học (Neurologist) chuẩn quốc tế kiêm Giám đốc Nội dung cho các chương trình Podcast chuyên sâu về Sức khỏe Trường thọ. 
