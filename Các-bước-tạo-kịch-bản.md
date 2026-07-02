@@ -1,6 +1,6 @@
 # 1. Chọn tiêu đề với NoteBookLM
 <details>
-<summary>Prom tạo tiêu đề</summary>
+<summary>Prompt tạo tiêu đề</summary>
 
 ```text
 Bạn là một Chuyên gia Thần kinh học kiêm Chuyên gia Tối ưu hóa Tiêu đề YouTube (YouTube Title Strategist). 
@@ -35,6 +35,9 @@ Yêu cầu xuất kết quả:
 ### Step 1: Add Link vào NodeBookLM + Sử dụng 1 trong 3 kịch bản dưới đây
 ### Step 2: Chuyển thành ghi chú ==> Xuất ra nguồn tham khảop ==> Lưu vào .txt
 
+<details>
+<summary>Prompt viết dàn ý - 4 phần</summary>
+
 ```text
 Bạn là một Chuyên gia Thần kinh học (Neurologist) chuẩn quốc tế kiêm Giám đốc Nội dung cho các chương trình Podcast chuyên sâu về Sức khỏe Trường thọ. 
 
@@ -61,7 +64,7 @@ Khán giả Âu-Mỹ ở độ tuổi này cực kỳ coi trọng "Sự tự ch�
 
 LƯU Ý: Nếu video nguồn nói về một chủ đề gián tiếp (Ví dụ: Giấc ngủ, tập thể dục, nước uống, hoặc ăn cá...), bạn bắt buộc phải tìm mọi cách kết nối một cách logic các dữ liệu đó với cơ chế hoạt động của não bộ và bệnh Sa sút trí tuệ (Dementia).
 ```
-
+</details> 
 
 # 2. Viết kịch bản với ChatGPT
 ### Insert file dàn ý
