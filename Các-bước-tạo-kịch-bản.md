@@ -38,7 +38,7 @@ YÊU CẦU XUẤT KẾ QUẢ:
 
 
 <details>
-<summary>Prompt chọn tiêu đề/summary>
+<summary>Chọn tên với chatGPT</summary>
 
 ```text
 Bạn là một Chuyên gia YouTube SEO kiêm Chuyên gia Phân tích Dữ liệu thị trường (Data Analyst). Hãy kích hoạt công cụ dữ liệu vidIQ để phân tích danh sách các tiêu đề video tiềm năng dưới đây.
@@ -56,6 +56,17 @@ HÃY THỰC HIỆN CÁC BƯỚC PHÂN TÍCH SAU:
 KẾT QUẢ XUẤT RA:
 Hãy lập một bảng so sánh các chỉ số (nếu vidIQ trả về số liệu cụ thể) và đưa ra kết luận: "Tiêu đề chiến thắng (Winner Title) tốt nhất là gì và tại sao?" bằng tiếng Việt.
 ```
+
+</details> 
+
+
+<details>
+<summary>Prompt viết dàn ý - 4 phần</summary>
+
+```text
+Nội dung1
+```
+
 </details> 
 
 ## 2. Soạn lại dàn ý với NodeBookLM
