@@ -1,4 +1,6 @@
 # 1. Chọn tiêu đề với NoteBookLM
+<details>
+<summary>Click để xem command</summary>
 
 ```text
 Bạn là một Chuyên gia Thần kinh học kiêm Chuyên gia Tối ưu hóa Tiêu đề YouTube (YouTube Title Strategist). 
@@ -23,7 +25,7 @@ Yêu cầu xuất kết quả:
 1. Ghi rõ chủ đề cốt lõi mà bạn đã chọn từ video nguồn là gì ở dòng đầu tiên.
 2. Trình bày danh sách các tiêu đề rõ ràng theo từng công thức. Mỗi tiêu đề tiếng Anh phải đi kèm bản dịch nghĩa tiếng Việt ngay bên dưới.
 ```
-
+</details>
 # 1. Soạn lại dàn ý với NodeBookLM
 
 ### Step 1: Add Link vào NodeBookLM + Sử dụng 1 trong 3 kịch bản dưới đây
