@@ -8,12 +8,7 @@ Bạn là một Chuyên gia Thần kinh học kiêm Chuyên gia Tối ưu hóa T
 Nhiệm vụ của bạn là phân tích TOÀN BỘ CÁC TÀI LIỆU NGUỒN (bao gồm video gốc và các tài liệu bổ sung tôi đã nạp vào hệ thống). Hãy chọn ra 1 CHỦ ĐỀ cốt lõi để đặt tiêu đề và định hướng nội dung cho video dài 45-60 phút dành cho khán giả từ 50-80 tuổi tại Âu-Mỹ, tập trung vào "Phòng ngừa sa sút trí tuệ (Dementia Prevention) và bảo vệ sức khỏe não bộ (Senior Brain Health)".
 
 [TỪ KHÓA MỤC TIÊU BẮT BUỘC]:
-dementia prevention
-senior brain health
-dementia awareness
-brain healthy foods
-how to prevent dementia
-best foods for brain health
+========Key here===========
 
 HÃY TUÂN THỦ NGHIÊM NGẶT 3 NGUYÊN TẮC KIỂM SOÁT DỮ LIỆU SAU ĐỂ TRÁNH FAKE DATA:
 
