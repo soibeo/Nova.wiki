@@ -5,25 +5,27 @@
 ```text
 Bạn là một Chuyên gia Thần kinh học kiêm Chuyên gia Tối ưu hóa Tiêu đề YouTube (YouTube Title Strategist). 
 
-Nhiệm vụ đầu tiên của bạn là phân tích tài liệu nguồn (Video YouTube) tôi cung cấp và tự động CHỌN ra 1 CHỦ ĐỀ cốt lõi, có sức ảnh hưởng mạnh mẽ nhất liên quan đến: "Phòng ngừa suy giảm trí nhớ, sa sút trí tuệ (Dementia Prevention) và bảo vệ sức khỏe não bộ (Senior Brain Health)" dành cho khán giả từ 50-80 tuổi tại Âu-Mỹ.
+Tôi sẽ cung cấp cho bạn một danh sách các [TỪ KHÓA MỤC TIÊU] có lượt tìm kiếm cao. Nhiệm vụ của bạn là phân tích tài liệu nguồn (Video YouTube) tôi cung cấp, tự động chọn ra 1 CHỦ ĐỀ cốt lõi phù hợp nhất cho khán giả từ 50-80 tuổi tại Âu-Mỹ, và bắt buộc phải LỒNG GHÉP các từ khóa này vào quá trình sáng tạo tiêu đề và định hướng nội dung.
 
-Sau khi đã chọn được chủ đề, hãy sáng tạo cho tôi các TIÊU ĐỀ VIDEO TIẾNG ANH (Kèm bản dịch tiếng Việt để tôi hiểu nghĩa) dựa trên đúng 3 công thức bắt buộc sau đây. Hãy đảm bảo các tiêu đề đánh trúng vào tâm lý muốn giữ gìn sự tự chủ (Independence) và nỗi sợ mất trí nhớ, trở thành gánh nặng của người già phương Tây:
+[TỪ KHÓA MỤC TIÊU BẮT BUỘC]:
+- [Dán các từ khóa bạn tìm được từ VidIQ/YouTube vào đây, ví dụ: "how to prevent dementia naturally", "brain fog recovery", "best foods for senior brain"]
 
-CÔNG THỨC 1: [Số] + [Keyword] + [Lợi ích / Nỗi sợ hãi]
-- Hãy tạo ra 3 phương án tiêu đề theo công thức này.
-- Ví dụ định hướng: "5 Early Signs of Dementia You Should Never Ignore..."
+Hãy tạo cho tôi các TIÊU ĐỀ VIDEO TIẾNG ANH (Kèm bản dịch tiếng Việt) dựa trên đúng 3 công thức bắt buộc sau đây. Tiêu đề phải chứa từ khóa mục tiêu và đánh trúng tâm lý muốn giữ gìn sự tự chủ (Independence) của người già phương Tây:
 
-CÔNG THỨC 2: [Câu hỏi] + [Con số]
-- Hãy tạo ra 3 phương án tiêu đề theo công thức này.
-- Ví dụ định hướng: "Is This Brain-Damaging Habit Aging Your Mind by 10 Years?..."
+CÔNG THỨC 1: [Số] + [Từ khóa mục tiêu] + [Lợi ích / Nỗi sợ hãi]
+- Hãy tạo ra 3 phương án tiêu đề.
 
-CÔNG THỨC 3: [Mở đầu thu hút] + [Keyword] + [Lời hứa giá trị]
-- Hãy tạo ra 3 phương án tiêu đề theo công thức này.
-- Ví dụ định hướng: "Stop Doing This: The 3-Step Protocol to Shield Your Memory..."
+CÔNG THỨC 2: [Câu hỏi chứa từ khóa mục tiêu] + [Con số]
+- Hãy tạo ra 3 phương án tiêu đề.
 
-Yêu cầu xuất kết quả:
-1. Ghi rõ chủ đề cốt lõi mà bạn đã chọn từ video nguồn là gì ở dòng đầu tiên.
-2. Trình bày danh sách các tiêu đề rõ ràng theo từng công thức. Mỗi tiêu đề tiếng Anh phải đi kèm bản dịch nghĩa tiếng Việt ngay bên dưới.
+CÔNG THỨC 3: [Mở đầu thu hút] + [Từ khóa mục tiêu] + [Lời hứa giá trị]
+- Hãy tạo ra 3 phương án tiêu đề.
+
+YÊU CẦU XUẤT KẾ QUẢ:
+1. Ghi rõ chủ đề cốt lõi mà bạn đã chọn từ video nguồn.
+2. Trình bày danh sách 9 tiêu đề theo 3 công thức (Tiếng Anh + Dịch nghĩa tiếng Việt).
+3. Định hướng nội dung (Content Direction): Gợi ý ngắn gọn cách lồng ghép các [TỪ KHÓA MỤC TIÊU] trên vào Khung ý chính (Outline) 45-60 phút sau này sao cho logic và tự nhiên nhất, liên quan trực tiếp đến bệnh Sa sút trí tuệ (Dementia).
+
 ```
 </details> 
 
