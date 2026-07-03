@@ -137,11 +137,16 @@ If you understand the instructions, look at the existing script content below an
 <summary>Phân cảnh + Thêm footage</summary>
 
 ```text
-"Now, based on the exact English script you just generated, let's create the visual storyboard. Your task is to break down that script text into small, consecutive visual scenes (each lasting about 10 to 25 seconds).
+Now, based on the exact English script you just generated, let's create the visual storyboard. Your task is to break down that script text into small, consecutive visual scenes (each lasting about 10 to 25 seconds).
 
-For each scene, output the information as PLAIN TEXT only. Do not use any tables, markdown charts, or bullet points. Just separate each scene with a double line break.
+For each scene, output the information as PLAIN TEXT only. Do not use any tables, markdown charts, or bullet points. Simply separate each scene with a double line break.
 
-Crucially, at the end of each scene description, you must include a dedicated section titled 'FOOTAGE ANALYSIS:'. In this section, analyze the visual elements needed for the scene. Break down the specific keywords for B-roll or footage, specifying the subject, the type of shot (e.g., close-up, wide shot, drone shot), the lighting/mood, and the exact action taking place, so it can be easily used for AI video generation or stock footage searching."
+For every single scene, you must format the output exactly like this:
+
+[Scene description and voiceover text here]
+FOOTAGE: [A concise, high-quality search prompt combining subject, action, shot type, and lighting, ready to be copied directly into stock video websites or AI video generators]
+
+Go ahead and generate the storyboard now.
 ```
 
 </details> 
