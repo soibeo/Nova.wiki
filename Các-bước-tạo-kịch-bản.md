@@ -66,67 +66,43 @@ Hãy lập một bảng so sánh các chỉ số (nếu vidIQ trả về số li
 <summary>Prompt viết dàn ý - 4 phần</summary>
 
 ```text
-TIÊU ĐỀ VIDEO: [ĐIỀN TIÊU ĐỀ CỦA BẠN VÀO ĐÂY]
+Hãy đóng vai là Chuyên gia Thần kinh học (Neurologist) chuẩn quốc tế kiêm Giám đốc Nội dung Podcast Sức khỏe Trường thọ. Sử dụng dữ liệu từ tài liệu nguồn tôi cung cấp để xây dựng một KHUNG Ý CHÍNH (OUTLINE) chi tiết bằng cấu trúc Markdown (H1, H2, H3) cho video dài 45-60 phút.
 
-Hãy đóng vai là một Chuyên gia Thần kinh học (Neurologist) chuẩn quốc tế kiêm Giám đốc Nội dung cho các chương trình Podcast chuyên sâu về Sức khỏe Trường thọ. 
+- CHỦ ĐỀ: Phòng ngừa suy giảm trí nhớ, sa sút trí tuệ (Dementia Prevention) và bảo vệ sức khỏe não bộ (Senior Brain Health).
+- ĐỐI TƯỢNG: Nam/nữ từ 50-80 tuổi tại các nước nói tiếng Anh (Mỹ, Anh, Úc, Canada).
+- TIÊU ĐỀ VIDEO: [ĐIỀN TIÊU ĐỀ VÀO ĐÂY - Ví dụ: 5 LOẠI CÁ NGUY HIỂM TẤN CÔNG NÃO BỘ]
 
-Tôi sẽ cung cấp cho bạn một tài liệu nguồn (Nội dung/Bản dịch từ một Video YouTube). Nhiệm vụ của bạn là sử dụng dữ liệu từ tài liệu nguồn này để xây dựng một KHUNG Ý CHÍNH (OUTLINE) chi tiết cho một video/podcast chuyên sâu có thời lượng từ 45 - 60 phút. Dàn ý này sẽ được sử dụng làm tài liệu nguồn trong NotebookLM để phát triển kịch bản sau này, vì vậy nó cần phải giàu thông tin, có tính chuyên môn cao và logic đậm đặc bằng cấu trúc Markdown (H1, H2, H3).
-
-Khung ý chính này phải được định hình lại hoàn toàn để phục vụ duy nhất cho:
-- CHỦ ĐỀ: Phòng ngừa suy giảm trí nhớ, sa sút trí tuệ (Dementia Prevention) và bảo vệ sức khỏe não bộ chuyên sâu (Senior Brain Health).
-- ĐỐI TƯỢNG KHÁN GIẢ: Nam và nữ từ 50 - 80 tuổi tại các nước nói tiếng Anh (Mỹ, Anh, Úc, Canada).
-
-
-HÃY TUÂN THỦ NGHIÊM NGẶT 2 NGUYÊN TẮC CHIẾN LƯỢC SAU:
-
-1. NÉ LỖI TRÙNG LẶP NỘI DUNG VỚI VIDEO GỐC (Anti-Reused Content):
-Tuyệt đối không tóm tắt lại video gốc theo cấu trúc cũ. Bạn phải "đại phẫu" toàn bộ nội dung từ tài liệu nguồn: Đảo ngược thứ tự logic, xáo trộn các luận điểm, thay đổi cách tiếp cận. Phải đặt lại tên cho các khái niệm (Ví dụ: Biến các mẹo vặt đơn lẻ trong tài liệu gốc thành một "Nghị trình khoa học" hoặc "Hệ thống bảo vệ" mới) để tạo ra một bộ khung độc nhất, né hoàn toàn thuật toán quét bản quyền của YouTube.
-
-2. ĐỊNH HƯỚNG TÂM LÝ KHÁN GIẢ ÂU-MỸ (50-80 TUỔI):
-Khán giả ở độ tuổi và khu vực này cực kỳ coi trọng "Sự tự chủ (Independence)" và "Lòng tự trọng (Dignity)". Toàn bộ các ý chính trong khung phải kết nối chặt chẽ với các giá trị: Giữ bộ não minh mẫn để tự quyết định cuộc sống cá nhân, tự quản lý tài chính/nhà cửa, không trở thành gánh nặng cho con cái và lưu giữ trọn vẹn ký ức gia đình. Tông giọng phải thẳng thắn, dựa trên bằng chứng khoa học (Evidence-based), uy nghiêm y khoa, không dọa dẫm tiêu cực và tuyệt đối không dùng từ ngữ mang tính thương hại, bề trên hay xem họ là người già yếu.
+TUÂN THỦ 2 NGUYÊN TẮC CHIẾN LƯỢC:
+1. ĐẠI PHẪU NỘI DUNG (Anti-Reused Content): Không tóm tắt theo cấu trúc cũ của tài liệu nguồn. Đảo ngược thứ tự logic, xáo trộn luận điểm và đặt tên lại cho các khái niệm để tạo bộ khung độc nhất, né quét bản quyền YouTube.
+2. TÂM LÝ KHÁN GIẢ ÂU-MỸ (50-80 TUỔI): Tôn trọng "Sự tự chủ (Independence)" và "Lòng tự trọng (Dignity)". Kết nối các ý với việc giữ não minh mẫn để tự quyết cuộc sống, không làm gánh nặng cho gia đình. Tông giọng thẳng thắn, dựa trên bằng chứng (Evidence-based), uy nghiêm y khoa, không dọa dẫm và không thương hại.
 
 ---
-HÃY XÂY DỰNG DÀN Ý CHI TIẾT THEO CẤU TRÚC SAU:
+XÂY DỰNG DÀN Ý THEO CẤU TRÚC 4 PHẦN VỚI CHIẾN LƯỢC CTA ĐA TẦNG:
 
 # TIÊU ĐỀ VIDEO & TỔNG QUAN
-- Thời lượng mục tiêu: 45-60 phút.
-- Mục tiêu chiến lược: Tối đa hóa thời gian xem, khẳng định uy tín y khoa, tôn vinh sự tự chủ của người cao tuổi và kích nổ tương tác bình luận.
+- Thời lượng: 45-60 phút. Mục tiêu: Tối đa hóa watch time, khẳng định uy tín y khoa, tôn vinh sự tự chủ và tối ưu hóa lượng tương tác comment bằng chiến lược hai giai đoạn.
 
-# PHẦN 1: MỞ ĐẦU (THE HOOK) (Thời lượng ước tính: 5-7 phút)
-- ## 1.1 Điểm phá vỡ mô thức & Đánh trúng tâm lý "Sự Tự Chủ"
-  * Đưa ra một hiểu lầm phổ biến hoặc sự thật y khoa gây sốc liên quan đến sa sút trí tuệ. Kết nối trực tiếp vấn đề này với nỗi sợ bị mất quyền tự quyết cuộc sống để giữ chân khán giả Âu-Mỹ ngay từ 30 giây đầu.
-- ## 1.2 Thiết lập góc nhìn Thần kinh học (Neurology Authority)
-  * Khẳng định tư duy tiếp cận y khoa hiện đại, thực tế, không lý thuyết suông để xây dựng niềm tin.
-- ## 1.3 Tạo vòng lặp mở (Open Loops)
-  * Thiết lập một "Hệ thống bí mật" hoặc "Cơ chế kích hoạt não bộ" cụ thể được hứa hẹn sẽ hé lộ ở Phần 4 nhằm giữ chân họ đến cuối video.
+# PHẦN 1: MỞ ĐẦU (THE HOOK) (5-7 phút)
+- ## 1.1 Điểm phá vỡ mô thức & Đánh trúng tâm lý "Sự Tự Chủ": Nêu bật hiểu lầm/nguy cơ sức khỏe gây sốc, kết nối trực tiếp với nỗi sợ mất quyền tự quyết cuộc sống.
+- ## 1.2 Thiết lập góc nhìn Thần kinh học: Khẳng định uy tín chuyên môn.
+- ## 1.3 Tạo vòng lặp mở (Open Loops) & CTA Mồi sớm (Soft CTA): Hứa hẹn tiết lộ một "Lá chắn sinh học" ở Phần 4. Ngay lập tức chèn 1 câu hỏi khảo sát tình trạng cực ngắn (Ví dụ: Thả số 1 nếu bạn từng quên vị trí chìa khóa/tên người quen, thả số 0 nếu chưa từng). Lướt qua nhanh dưới 5 giây để không gãy mạch.
 
-# PHẦN 2: "ĐẠI PHẪU" KHOA HỌC NÃO BỘ (THE DEEP-DIVE SCIENCE) (Thời lượng ước tính: 15-20 phút)
-- ## 2.1 Tái cấu trúc cơ chế sinh học thần kinh (Né lỗi trùng lặp)
-  * Dựa trên tài liệu nguồn, hãy đảo ngược và đặt tên lại cho các cơ chế gây suy giảm trí nhớ (Ví dụ: Thay vì nói về lão hóa thông thường, hãy gọi là "Hội chứng rò rỉ synap" hoặc "Nghị trình suy thoái neuron"). Giải thích sâu về mặt sinh học nhưng dễ hiểu cho khán giả.
-- ## 2.2 Chiến lược hình ảnh & Nhịp độ thị giác chuyên sâu (Visual Pacing)
-  * Gợi ý các phân cảnh, đồ họa 3D mô phỏng não bộ, biểu đồ khoa học thay đổi mỗi 4-6 giây để duy trì sự tập trung cao độ.
-- ## 2.3 Case Study độc quyền từ góc nhìn Thần kinh học
-  * Phác thảo 2 ví dụ lâm sàng hoặc nghiên cứu độc lập (từ tài liệu nguồn được xáo trộn lại) để đảm bảo nội dung mang tính độc bản cao.
+# PHẦN 2: PHÂN TÍCH VẤN ĐỀ CHUYÊN SÂU (15-20 phút)
+- ## 2.1 Tổng quan khoa học nền tảng: Giải thích cơ chế tổng quan (Ví dụ: Độc tố, kim loại nặng vượt qua Hàng rào máu não tàn phá neuron như thế nào).
+- ## 2.2 Danh sách liệt kê & Bóc tách chi tiết (Né lỗi trùng lặp): Đi sâu vào danh sách cụ thể (Ví dụ: Từng loại mối nguy cụ thể từ tài liệu nguồn, đặt tên lại cho các mối nguy này). Gợi ý visual pacing thay đổi hình ảnh/đồ họa mỗi 4-6 giây.
+- ## 2.3 Nghiên cứu điển hình (Case Study): Phác thảo 2 ví dụ lâm sàng độc quyền dựa trên tài liệu gốc để tạo tính độc bản.
 
-# PHẦN 3: HỆ THỐNG BẢO VỆ NÃO BỘ 2 GIAI ĐOẠN (THE PROTECTION PROTOCOL) (Thời lượng ước tính: 20-25 phút)
-- ## 3.1 Giai đoạn 1: Kích hoạt Thần kinh Cấp thiết (Acute Neuro-Activation)
-  * Các hành động, bài tập trí não hoặc thay đổi lối sống cốt lõi từ tài liệu gốc nhưng được hệ thống hóa lại, có thể áp dụng ngay để thấy sự cải thiện ngắn hạn, giúp người cao tuổi lấy lại sự tự tin.
-- ## 3.2 Giai đoạn 2: Lá chắn Não bộ Trường thọ (Long-Term Neuro-Shield)
-  * Các chiến lược dài hạn về dinh dưỡng cho não, routines bảo vệ nhận thức để duy trì sự minh mẫn đến cuối đời, không làm phiền đến gia đình.
-- ## 3.3 Điểm tương tác & Kéo lại sự chú ý
-  * Đan xen các câu hỏi tu từ mang tính tôn trọng năng lực tư duy của khán giả (Ví dụ: "Bạn có nhận ra sự thay đổi này trong thói quen đọc sách hàng ngày của mình?") để duy trì Retention.
+# PHẦN 3: GIẢI QUYẾT VẤN ĐỀ - HỆ THỐNG BẢO VỆ 2 GIAI ĐOẠN (20-25 phút)
+- ## 3.1 Giai đoạn 1: Kích hoạt Thần kinh Cấp thiết: Giải pháp đào thải độc tố/bài tập trí não ngắn hạn từ tài liệu gốc nhưng được hệ thống hóa lại.
+- ## 3.2 Giai đoạn 2: Lá chắn Não bộ Trường thọ: Chiến lược dài hạn (dinh dưỡng, routines) giúp duy trì sự minh mẫn lâu dài.
+- ## 3.3 Đỉnh cao giá trị & CTA Kích nổ chính (Main CTA): Tận dụng lúc khán giả đang thỏa mãn nhất sau khi nhận toàn bộ giải pháp. Đưa ra câu hỏi bình chọn chủ đề tiếp theo bằng số 0 hoặc 1 (Ví dụ: Gõ 1 nếu muốn tập sau nói về Giấc ngủ sâu, gõ 0 nếu muốn nói về Thực phẩm siêu thị).
 
-# PHẦN 4: KẾT LUẬN TÔN VINH & CTA TỐI GIẢN (ACTIONABLE OUTRO) (Thời lượng ước tính: 3-5 phút)
-- ## 4.1 Đóng vòng lặp thông tin
-  * Tiết lộ câu trả lời hoặc giải pháp cốt lõi đã hứa ở Phần 1.
-- ## 4.2 Thông điệp truyền cảm hứng về "Lòng Tự Trọng" trong 1 câu
-  * Một câu đúc kết mạnh mẽ, khẳng định người cao tuổi hoàn toàn có quyền và có khả năng làm chủ vận mệnh bộ não của họ.
-- ## 4.3 Tương tác siêu đơn giản bằng số 0 hoặc 1 (CTA)
-  * Loại bỏ mọi sự phức tạp. Yêu cầu khán giả phản hồi dưới comment bằng một con số:
-    * *Mẫu lựa chọn chủ đề:* "Để tôi chuẩn bị nội dung tốt nhất cho buổi podcast tới, hãy bình luận: Số **1** nếu bạn muốn tôi phân tích về các loại thực phẩm bổ não tốt nhất tại siêu thị, số **0** nếu bạn muốn biết cách cải thiện giấc ngủ sâu để xóa bỏ độc tố trong não."
-    * *Mẫu cam kết hành động:* "Hãy gõ số **1** nếu bạn cam kết thực hiện bước đầu tiên này ngay hôm nay vì sự minh mẫn của chính mình, gõ số **0** nếu bạn muốn tôi giải đáp thêm các thắc mắc ở video sau."
+# PHẦN 4: KẾT LUẬN & ĐIỀU HƯỚNG BINGE-WATCHING (ACTIONABLE OUTRO) (3-5 phút)
+- ## 4.1 Đóng vòng lặp thông tin: Tiết lộ giải pháp cốt lõi đã hứa ở Phần 1.
+- ## 4.2 Thông điệp truyền cảm hứng trong 1 câu: Khẳng định quyền làm chủ vận mệnh bộ não của người cao tuổi để bảo vệ lòng tự trọng.
+- ## 4.3 Kêu gọi hành động điều hướng (End Screen CTA): Tuyệt đối không xin comment/subscribe tại đây. Hướng dẫn khán giả bấm trực tiếp vào video tiếp theo xuất hiện trên màn hình kết thúc để tạo chuỗi xem liên tục.
 
-Hãy tạo ra một dàn ý cực kỳ chi tiết, logic bằng tiếng Việt dựa trên các nguyên tắc trên để chuẩn bị nạp dữ liệu vào NotebookLM.
+Hãy tạo dàn ý cực kỳ chi tiết, logic bằng tiếng Việt theo đúng khung trên.
 ```
 </details> 
 
