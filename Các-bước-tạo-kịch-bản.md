@@ -149,16 +149,25 @@ If you understand the instructions, look at the existing script content below an
 <summary>Phân cảnh + Thêm footage</summary>
 
 ```text
-Now, based on the exact English script you just generated, let's create the visual storyboard. Your task is to break down that script text into small, consecutive visual scenes (each lasting about 10 to 25 seconds).
+For every scene, strictly follow these rules:
 
-For each scene, output the information as PLAIN TEXT only. Do not use any tables, markdown charts, or bullet points. Simply separate each scene with a double line break.
 
-For every single scene, you must format the output exactly like this:
 
-[Scene description and voiceover text here]
-FOOTAGE: [A concise, high-quality search prompt combining subject, action, shot type, and lighting, ready to be copied directly into stock video websites or AI video generators]
+- Start with "Scene X".
 
-Go ahead and generate the storyboard now.
+- Copy the exact English script for that scene without changing a single word.
+
+- Immediately below, provide the Vietnamese translation.
+
+- Do NOT write any scene description, visual description, camera direction, cinematic description, or any additional text.
+
+- After that, provide exactly 3 footage search prompts.
+
+- Each footage prompt must contain ONLY 3–5 words.
+
+- The prompts should describe only the main subject or action from the narration and be optimized for searching on Envato Elements, Pexels, Shutterstock, Artgrid, Storyblocks, or Adobe Stock.
+
+- Follow the script exactly without adding, removing, or modifying any information.
 ```
 
 </details> 
