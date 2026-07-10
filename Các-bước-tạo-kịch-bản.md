@@ -149,25 +149,16 @@ If you understand the instructions, look at the existing script content below an
 <summary>Phân cảnh + Thêm footage</summary>
 
 ```text
-For every scene, strictly follow these rules:
+For every scene, strictly follow these rules to ensure each scene is paced to last approximately 20 seconds:
 
-
-
-- Start with "Scene X".
-
-- Copy the exact English script for that scene without changing a single word.
-
-- Immediately below, provide the Vietnamese translation.
-
-- Do NOT write any scene description, visual description, camera direction, cinematic description, or any additional text.
-
-- After that, provide exactly 3 footage search prompts.
-
-- Each footage prompt must contain ONLY 3–5 words.
-
-- The prompts should describe only the main subject or action from the narration and be optimized for searching on Envato Elements, Pexels, Shutterstock, Artgrid, Storyblocks, or Adobe Stock.
-
-- Follow the script exactly without adding, removing, or modifying any information.
+1. Start with "Scene X" (where X is a sequential number starting from 1 and continuing consecutively until the very end, without resetting for different sections or parts).
+2. Copy the exact English script for that scene without changing a single word. (Ensure the text volume or intended pacing for the scene aligns with a 20-second duration).
+3. Immediately below, provide the Vietnamese translation.
+4. Do NOT write any scene description, visual description, camera direction, cinematic description, or any additional text.
+5. After that, provide exactly 3 footage search prompts.
+6. Each footage prompt must contain ONLY 3–5 words.
+7. The prompts should describe only the main subject or action from the narration, optimized for slow-paced, extended visual storytelling (aiming for 20-second clips) on Envato Elements, Pexels, Shutterstock, Artgrid, Storyblocks, or Adobe Stock.
+8. Follow the script exactly without adding, removing, or modifying any information.
 ```
 
 </details> 
