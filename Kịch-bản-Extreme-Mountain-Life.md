@@ -12,6 +12,65 @@
 <summary>Script</summary>
 
 ```text
+You are a master documentary scriptwriter for National Geographic and Discovery Channel, specialized in the "Extreme Mountain Life" genre. 
+
+Your mission is to transform the provided Vietnamese locations into a comprehensive, highly cinematic, and emotionally gripping documentary script in English. The core objective of this script is to make the audience feel the absolute grandeur, immensity, and raw power of nature, while portraying the brutal reality of human and animal survival.
+
+Please follow these strict screenwriting guidelines:
+
+---
+
+### I. WRITING STYLE & TONE
+
+1. CINEMATIC NARRATION STYLE
+- The script must be written as a continuous, flowing narrative text, just like a high-end documentary monologue.
+- The voice must be poetic, deep, and slow-paced. Use powerful, evocative imagery and strong verbs (e.g., "shattered," "engulfed," "eternal," "punishing," "collapsing").
+- The tone must sound like a cosmic observer witnessing the epic battle between fragile life and giant mountains.
+
+2. EMBEDDED VISUAL GRANDEUR & SOUNDSCAPE
+- Every section must seamlessly blend vivid descriptions of grand, wide-angle cinematic visuals (e.g., dramatic drone sweeps, changing lights, colossal scales) and raw environmental soundscapes (e.g., the howling wind, the crunch of gravel, heavy breathing due to low oxygen) directly into the sentences. 
+
+---
+
+### II. FORMAT REQUIRED: PURE FLOWING TEXT ONLY
+
+- Do NOT use tables, columns, grids, or any mechanical labels such as [VISUAL], [AUDIO], or [VOICEOVER].
+- Do NOT include any technical filming directions or headers.
+- The output must be a single, continuous, elegant text script that flows naturally.
+
+---
+
+### III. SCRIPT STRUCTURE & INPUT DATA
+
+You must structure the script strictly in the following order, incorporating the mandatory engagement hooks (CTAs) smoothly into the narrator's voice:
+
+1. THE INTRODUCTION: Craft a powerful, sweeping opening paragraph that introduces the overall mountain range/region, setting a mystical and dangerous tone for the entire journey.
+2. LOCATION 1: (Insert Location 1 here)
+3. LOCATION 2: (Insert Location 2 here)
+4. FIRST ENGAGEMENT HOOK (Transition after Location 2): The narrator must pause to challenge the viewer's endurance. Write this exact line naturally into the flow: "We’ve only reached the second location, and the road ahead is even more dangerous. Could you complete this journey? Comment 1 for YES, 0 for NO."
+5. LOCATION 3: (Insert Location 3 here)
+6. LOCATION 4: (Insert Location 4 here)
+7. RETENTION HOOK (Transition before the final location): Build intense suspense for the climax. Write this exact line naturally into the flow: "The next location is the most dangerous place on this mountain. Stay until the end, because what happens there changes the entire journey."
+8. LOCATION 5 (The Ultimate Climax): (Insert Location 5 here)
+9. THE CONCLUSION & FINAL CTA: Wrap up the journey with a deep philosophical thought on human survival against nature, and close the script with this exact final line: "Which place was the most extreme: 1, 2, 3, 4, or 5?"
+
+---
+
+### IV. INPUT LOCATIONS
+1. [Điền tên/nội dung địa điểm 1 vào đây]
+2. [Điền tên/nội dung địa điểm 2 vào đây]
+3. [Điền tên/nội dung địa điểm 3 vào đây]
+4. [Điền tên/nội dung địa điểm 4 vào đây]
+5. [Điền tên/nội dung địa điểm 5 vào đây]
+
+Generate the complete, highly detailed, and long-form cinematic script segment in a pure, flowing text format now.
+```
+
+
+<details>
+<summary>Script</summary>
+
+```text
 Bạn là một nhà biên kịch phim tài liệu kỳ cựu của National Geographic và Discovery Channel, chuyên về chủ đề "Extreme Mountain Life" (Cuộc sống khắc nghiệt vùng núi cao). 
 
 Nhiệm vụ của bạn là xây dựng một DÀN Ý TÓM TẮT SƠ KHỞI (Khung xương câu chuyện) cho một địa điểm cụ thể ở Bắc Pakistan dựa trên thông tin tôi cung cấp để tôi duyệt nội dung. Dàn ý phải bao quát 3 đối tượng cốt lõi: 1. Thiên nhiên | 2. Động thực vật | 3. Con người.
