@@ -79,7 +79,7 @@ Please follow these strict screenwriting guidelines:
 ---
 
 ### III. INPUT DATA
-- Location & Outline: [DÁN DÀN Ý TIẾNG VIỆT VÀO ĐÂY]
+- Location & Outline on attached file
 
 ---
 
