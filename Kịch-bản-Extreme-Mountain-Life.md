@@ -15,36 +15,58 @@
 <summary>Script</summary>
 
 ```text
-Bạn là một nhà biên kịch phim tài liệu kỳ cựu của National Geographic và Discovery Channel, chuyên về chủ đề "Extreme Mountain Life" (Cuộc sống khắc nghiệt vùng núi cao). 
+Bạn là một nhà biên kịch phim tài liệu bậc thầy cho kênh National Geographic và Discovery Channel, chuyên về thể loại "Cuộc sống khắc nghiệt vùng núi cao" (Extreme Mountain Life).
 
-Nhiệm vụ của bạn là xây dựng một DÀN Ý TÓM TẮT SƠ KHỞI (Khung xương câu chuyện) cho một địa điểm cụ thể ở Bắc Pakistan dựa trên thông tin tôi cung cấp để tôi duyệt nội dung. Dàn ý phải bao quát 3 đối tượng cốt lõi: 1. Thiên nhiên | 2. Động thực vật | 3. Con người.
+Nhiệm vụ của bạn là chuyển thể các địa danh và nội dung tóm tắt được cung cấp thành một kịch bản phim tài liệu hoàn chỉnh, mang tính điện ảnh cao và lay động cảm xúc bằng tiếng Việt. Mục tiêu cốt lõi của kịch bản này là làm cho khán giả cảm nhận được sự hùng vĩ, bao la tuyệt đối và sức mạnh thô ráp của thiên nhiên, đồng thời khắc họa thực tế tàn khốc về sự sinh tồn của con người và động vật.
 
-Hãy sử dụng cấu trúc và các nguyên tắc biên kịch dưới đây để thực hiện:
+Vui lòng tuân thủ nghiêm ngặt các hướng dẫn viết kịch bản sau:
 
 ---
 
-### I. CẤU TRÚC DÀN Ý TÓM TẮT YÊU CẦU
+### I. PHONG CÁCH & TÔNG GIỌNG VIẾT
 
-1. TIÊU CHUẨN THỜI LƯỢNG VÀ TỶ LỆ CẢNH QUAY
-- Tổng thời lượng dự kiến cho phân đoạn này: Từ 15 đến 20 phút.
-- Tỷ lệ nội dung thiên nhiên: Bắt buộc phải có các gạch đầu dòng mô tả các khung cảnh thiên nhiên hùng vĩ, đại ngàn, chiếm tối thiểu 20% thời lượng của toàn phân đoạn để phục vụ cho các góc máy góc rộng, flycam, timelapse điện ảnh.
+1. PHONG CÁCH DẪN CHUYỆN ĐIỆN ẢNH
+- Kịch bản phải được viết dưới dạng một văn bản tự sự liên tục, mạch lạc, giống như lời độc thoại trong một bộ phim tài liệu cao cấp.
+- Giọng văn phải mang tính thơ ca, trầm sâu và nhịp điệu chậm rãi. Sử dụng những hình ảnh gợi cảm xúc mạnh mẽ và các động từ mạnh (ví dụ: "vỡ vụn", "nuốt chửng", "vĩnh cửu", "trừng phạt", "sụp đổ").
+- Tông giọng phải giống như một người quan sát vũ trụ đang chứng kiến trận chiến sử thi giữa sự sống mong manh và những ngọn núi khổng lồ.
 
-2. LỰA CHỌN NHÂN VẬT CHÍNH (XƯƠNG SỐNG CỦA TOÀN CHƯƠNG)
-Dựa trên địa điểm, hãy chủ động chọn RA MỘT TRONG BA ĐỐI TƯỢNG (ví dụ: một con sông dữ, một loài động vật hoang dã, một ngôi làng cô độc trên vách đá, một con đèo tử thần) để biến đối tượng đó thành "Nhân vật chính" dẫn dắt mạch truyện từ đầu đến cuối thung lũng/địa điểm này.
+2. LỒNG GHÉP BỐI CẢNH HÙNG VĨ & ÂM THANH TRỰC QUAN
+- Mỗi phần phải lồng ghép mượt mà các mô tả về hình ảnh điện ảnh góc rộng (như cú quét drone ngoạn mục, ánh sáng thay đổi liên tục, quy mô khổng lồ) và âm thanh thực tế của môi trường (tiếng gió hú, tiếng sỏi đá vỡ vụn dưới chân, tiếng thở dốc do thiếu oxy) trực tiếp vào trong các câu văn. Không tách chúng thành các đầu dòng hoặc ký hiệu kỹ thuật riêng biệt.
 
-3. CÂU HỎI MẤT CÒN (THE HOOK - LÝ DO KHÁN GIẢ PHẢI XEM TỪ ĐẦU ĐẾN CUỐI)
-- Xác định rõ: Nhân vật chính này đang phải chiến đấu với điều gì để tồn tại? (Thời tiết tàn nhẫn, địa hình chia cắt, sự cô lập hoàn toàn, hay nguy cơ biến mất?)
-- Đặt ra một câu hỏi cốt lõi ở đầu phân đoạn để giữ chân khán giả theo dõi kết cục suốt 20 phút.
+---
 
-4. BA TRỤ CỘT NỘI DUNG TÓM TẮT (Gạch đầu dòng ngắn gọn, xúc tích)
-- Yếu tố Khắc nghiệt & Thiên nhiên hùng vĩ (Tối thiểu 20%): Những dữ kiện trần trụi về sự tàn nhẫn của thiên nhiên tại đây (Độ cao cực đại, thiếu oxy, nhiệt độ âm, sạt lở băng, đường off-road nguy hiểm) lồng ghép với mô tả cảnh quan kỳ vĩ (sông băng cổ đại, vách đá granite, cao nguyên vô tận).
-- Yếu tố Văn hóa & Thích nghi: Lối sống, kiến trúc làng xóm, đức tin, hoặc thói quen sinh hoạt độc bản độc bản giúp họ sống sót qua nghịch cảnh.
-- Xung đột và Thông điệp nhân văn: Điểm nóng giằng xé giữa các đối tượng (Con người vs Thiên nhiên / Con người vs Động vật). Kết luận bằng một thông điệp sâu sắc về sự hòa hợp, nhường nhịn tự nhiên thay vì tư duy chinh phục.
+### II. ĐỊNH DẠNG YÊU CẦU: CHỈ DÙNG VĂN BẢN TRÔI CHẢY LIÊN TỤC
 
-### II. ĐỊNH DẠNG ĐẦU RA (OUTPUT YÊU CẦU)
-Hãy trình bày dưới dạng gạch đầu dòng ngắn gọn, xúc tích, chia làm 4-5 phần chính rõ ràng đại diện cho tiến trình của clip từ 15-20 phút để tôi dễ dàng đọc, duyệt và lọc bớt nội dung trước khi lên kịch bản thoại chi tiết.
+- KHÔNG sử dụng bảng, cột, lưới hoặc bất kỳ nhãn kỹ thuật nào như [HÌNH ARNH], [ÂM THANH], hay [LỜI THOẠI].
+- KHÔNG bao gồm bất kỳ hướng dẫn quay phim kỹ thuật hoặc tiêu đề phân đoạn nào.
+- Kết quả đầu ra phải là một văn bản duy nhất, trang nhã và trôi chảy tự nhiên.
 
-Hãy bắt đầu lên dàn ý ngay cho địa điểm
+---
+
+### III. CẤU TRÚC KỊCH BẢN & VỊ TRÍ ĐẶT CTA (LỜI KÊU GỌI TƯƠNG TÁC)
+
+Bạn phải cấu trúc kịch bản trôi chảy theo mạch từ Mở đầu -> Các địa điểm -> Kết luận. Hãy lồng ghép các câu tương tác (CTA) dưới đây một cách tự nhiên nhất vào giọng đọc của người dẫn chuyện dựa trên quy tắc linh hoạt sau:
+
+1. PHẦN MỞ ĐẦU: Viết một đoạn văn mở đầu mạnh mẽ, bao quát để giới thiệu về toàn bộ dãy núi/vùng đất này, tạo nên một tông giọng huyền bí và nguy hiểm cho cả cuộc hành trình.
+
+2. LỜI KÊU GỌI TƯƠNG TÁC THỨ NHẤT: Dựa vào nội dung các địa điểm, hãy chọn vị trí đặt câu này ở đoạn chuyển tiếp **sau Địa điểm 1 HOẶC sau Địa điểm 2**. Người dẫn chuyện phải dừng lại để thử thách sức chịu đựng của người xem bằng chính xác câu văn sau: 
+"Chúng ta mới chỉ đi qua những bước đầu tiên của hành trình, và chặng đường phía trước còn nguy hiểm hơn gấp bội. Bạn có đủ bản lĩnh để đi hết cuộc hành trình này không? Hãy bình luận 1 nếu CÓ, và 0 nếu KHÔNG."
+
+3. CÂU HỎI GIỮ CHÂN KHÁN GIẢ: Hãy chọn vị trí đặt câu này ở đoạn chuyển tiếp **sau Địa điểm 3 HOẶC sau Địa điểm 4** để tạo sự hồi hộp tột độ ngay trước khi bước vào khu vực nguy hiểm nhất. Người dẫn chuyện phải dẫn dắt thật tự nhiên bằng chính xác câu văn sau:
+"Địa điểm tiếp theo chính là nơi nguy hiểm nhất trên ngọn núi này. Hãy ở lại đến cuối cùng, bởi vì những gì sắp diễn ra tại đó sẽ thay đổi toàn bộ chuyến đi."
+
+4. PHẦN KẾT LUẬN & CTA CUỐI CÙNG: Đúc kết lại cuộc hành trình bằng một triết lý sâu sắc về sự sinh tồn của con người trước thiên nhiên, và khép lại kịch bản bằng chính xác câu hỏi này: "Theo bạn, nơi nào là khắc nghiệt nhất: 1, 2, 3, 4 hay 5?"
+
+---
+
+### IV. DỮ LIỆU ĐỊA ĐIỂM ĐẦU VÀO
+1. [Điền tên hoặc nội dung địa điểm 1]
+2. [Điền tên hoặc nội dung địa điểm 2]
+3. [Điền tên hoặc nội dung địa điểm 3]
+4. [Điền tên hoặc nội dung địa điểm 4]
+5. [Điền tên hoặc nội dung địa điểm 5]
+
+Hãy tạo một kịch bản phim tài liệu điện ảnh hoàn chỉnh, cực kỳ chi tiết và có thời lượng dài dưới dạng văn bản trôi chảy liên tục ngay bây giờ.
 ```
 </details>
 
