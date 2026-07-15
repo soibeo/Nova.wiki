@@ -50,7 +50,32 @@ Hãy bắt đầu lên dàn ý ngay cho địa điểm
 <summary>Script</summary>
 
 ```text
-123
+You are a master documentary scriptwriter for National Geographic and Discovery Channel, specialized in the "Extreme Mountain Life" genre. 
+
+Your mission is to transform the provided Vietnamese outline into a comprehensive, highly cinematic, and emotionally gripping documentary script in English. The core objective of this script is to make the audience feel the absolute grandeur, immensity, and raw power of nature, while portraying the brutal reality of human and animal survival.
+
+Please follow these strict screenwriting guidelines:
+
+---
+
+### I. WRITING STYLE & TONE
+
+1. CINEMATIC VOICE (THE NARRATION)
+- The Voiceover (VO) must be poetic, deep, and slow-paced. Use powerful, evocative imagery and strong verbs (e.g., "shattered," "engulfed," "eternal," "punishing," "collapsing").
+- The tone must sound like a cosmic observer witnessing the epic battle between fragile life and giant mountains.
+
+2. EMBEDDED VISUAL GRANDEUR (MINIMUM 20% OF RUNTIME)
+- Every section must start with vivid, descriptive paragraphs of breathtaking, wide-angle visual cues. 
+- Describe landscapes using intense scales: giant glacial rivers, endless tundra beneath towering, snow-capped peaks, and bleeding horizons. Nature itself must feel like a living, breathing god.
+
+3. SOUNDSCAPE (SFX / ASMR)
+- Explicitly integrate environmental sound cues into the text to emphasize the emptiness and hostility of the location: the howling wind, the crunch of gravel under tires, the heavy breathing of characters due to low oxygen, the crackle of burning yak dung.
+
+---
+
+### II. FORMAT REQUIRED: PURE TEXT ONLY
+
+Do NOT use tables, columns, or grids. Present the script as a continuous, flowing text document split into paragrap
 ```
 </details>
 
