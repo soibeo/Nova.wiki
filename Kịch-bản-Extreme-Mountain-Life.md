@@ -60,22 +60,30 @@ Please follow these strict screenwriting guidelines:
 
 ### I. WRITING STYLE & TONE
 
-1. CINEMATIC VOICE (THE NARRATION)
-- The Voiceover (VO) must be poetic, deep, and slow-paced. Use powerful, evocative imagery and strong verbs (e.g., "shattered," "engulfed," "eternal," "punishing," "collapsing").
+1. CINEMATIC NARRATION STYLE
+- The script must be written as a continuous, flowing narrative text, just like a high-end documentary monologue or an immersive storybook.
+- The voice must be poetic, deep, and slow-paced. Use powerful, evocative imagery and strong verbs (e.g., "shattered," "engulfed," "eternal," "punishing," "collapsing").
 - The tone must sound like a cosmic observer witnessing the epic battle between fragile life and giant mountains.
 
-2. EMBEDDED VISUAL GRANDEUR (MINIMUM 20% OF RUNTIME)
-- Every section must start with vivid, descriptive paragraphs of breathtaking, wide-angle visual cues. 
-- Describe landscapes using intense scales: giant glacial rivers, endless tundra beneath towering, snow-capped peaks, and bleeding horizons. Nature itself must feel like a living, breathing god.
-
-3. SOUNDSCAPE (SFX / ASMR)
-- Explicitly integrate environmental sound cues into the text to emphasize the emptiness and hostility of the location: the howling wind, the crunch of gravel under tires, the heavy breathing of characters due to low oxygen, the crackle of burning yak dung.
+2. EMBEDDED VISUAL GRANDEUR & SOUNDSCAPE (MINIMUM 20% OF RUNTIME)
+- Every section must seamlessly blend vivid descriptions of grand, wide-angle cinematic visuals (e.g., dramatic drone sweeps, changing lights, colossal scales) and raw environmental soundscapes (e.g., the howling wind, the crunch of gravel, heavy breathing due to low oxygen, the crackle of burning yak dung) directly into the sentences. Do not isolate them into bullet points or separate technical cues.
 
 ---
 
-### II. FORMAT REQUIRED: PURE TEXT ONLY
+### II. FORMAT REQUIRED: PURE FLOWING TEXT ONLY
 
-Do NOT use tables, columns, or grids. Present the script as a continuous, flowing text document split into paragrap
+- Do NOT use tables, columns, grids, or any mechanical labels such as [VISUAL], [AUDIO], or [VOICEOVER].
+- Do NOT include any technical filming directions or headers.
+- The output must be a single, continuous, elegant text script that flows naturally from a grand Introduction, moves seamlessly through distinct narrative paragraphs named after the provided locations, and finishes with a powerful, emotional Conclusion.
+
+---
+
+### III. INPUT DATA
+- Location & Outline: [DÁN DÀN Ý TIẾNG VIỆT VÀO ĐÂY]
+
+---
+
+Generate the complete, highly detailed 15-20 minute cinematic script segment in a pure, flowing text format now.
 ```
 </details>
 
