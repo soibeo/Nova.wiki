@@ -1,7 +1,7 @@
 # 1. Tìm footage và địa điểm
 ## 1.1 Tìm khu vùng núi của 1 quốc gia bất kỳ
 
-## 1.2 Tìm footage 
+## 1.2 Tìm từ khóa địa danh để dùng tool footage 
 <details>
 <summary>Script</summary>
 
@@ -16,7 +16,9 @@ Hãy soạn cho tôi danh sách từ khóa tối ưu để cào data không bị
 ```
 </details>
 
-## 1.3 Dựa trên footage chọn vị trí
+## 1.3 Dùng tool cào footage
+
+## 1.4 Dựa trên footage chọn vị trí
 <details>
 <summary>Script</summary>
 
