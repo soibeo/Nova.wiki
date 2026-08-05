@@ -822,3 +822,12 @@ Xuất toàn bộ kịch bản hoàn chỉnh vào một file `.md` duy nhất. K
 ```
 </details>
 
+
+## 2.2 Viết phần mô tả
+<details>
+<summary>Script</summary>
+
+```text
+123
+```
+</details>
