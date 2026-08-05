@@ -1,4 +1,4 @@
-# 1. Tìm footage và địa điểm
+# 1. Tìm footage và địa điểm bằng Gemnini
 ## 1.1 Tìm khu vùng núi của 1 quốc gia bất kỳ
 
 ## 1.2 Tìm từ khóa địa danh để dùng tool footage 
@@ -37,7 +37,7 @@ Hãy phân tích ngắn gọn theo các bước:
 ```
 </details>
 
-# 2. Viết kịch bản
+# 2. Viết kịch bản bằng chatGPT
 
 <details>
 <summary>Script</summary>
