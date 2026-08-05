@@ -37,6 +37,18 @@ Hãy phân tích ngắn gọn theo các bước:
 ```
 </details>
 
+
+## 1.5 Phân tích vị trí + tìm điểm neo
+<details>
+<summary>Script</summary>
+
+```text
+cho tôi location của 4 vùng này, và chọn 1 vùng làm điểm neo
+```
+</details>
+
+## 1.6 Sắp xếp lại trên google map và về thứ tự
+
 # 2. Viết kịch bản bằng chatGPT
 
 <details>
