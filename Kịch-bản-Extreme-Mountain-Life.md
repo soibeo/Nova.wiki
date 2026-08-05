@@ -50,7 +50,7 @@ cho tôi location của 4 vùng này, và chọn 1 vùng làm điểm neo
 ## 1.6 Sắp xếp lại trên google map và về thứ tự
 
 # 2. Viết kịch bản bằng chatGPT
-
+## 2.1 Viết kịch bản
 <details>
 <summary>Script</summary>
 
